@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+<int name="coins" value="1000" />
+<int name="best" value="7" />
+<int name="owned0" value="1" />
+<int name="owned1" value="7" />
+<int name="owned2" value="1" />
+<int name="selected0" value="0" />
+<int name="selected1" value="1" />
+<int name="selected2" value="0" />
+<boolean name="sound" value="true" />
+<boolean name="music" value="true" />
+</map>

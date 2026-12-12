@@ -1,0 +1,15 @@
+{
+  "hoop_size": 512,
+  "anchor_x": 256.0002136230469,
+  "anchor_y": 299.6838073730469,
+  "rim_half_width": 53.475555419921875,
+  "ball_frame_size": 128,
+  "ball_frames": 24,
+  "net_frames": 16,
+  "net_anchor_x": 96.00021362304688,
+  "net_anchor_y": 23.683807373046875,
+  "net_frame_size": 192,
+  "rim_world_diameter": 0.45,
+  "ball_world_diameter": 0.24,
+  "net_world_length": 0.4
+}

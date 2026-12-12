@@ -1,0 +1,12 @@
+dunk2d 0.4.0
+
+Eski Sokak Basket'i SİLMEDEN bu APK'yı açıp güncelle. Adı dunk2d olur; paket ve imza aynı, kayıtlar korunur.
+Android 8.0+ gerekir. İnternetsizdir.
+
+Her kategoride 23 görünüm: eski üçü + 20 yeni tema.
+Dükkânda SONRAKİ/ÖNCEKİ veya yana kaydırma ile sayfa değiştir. Küçük resme/ÖNİZLE'ye dokununca uyumlu setin hareketli ücretsiz önizlemesi açılır. Önizleme altın kazandırmaz veya harcamaz; mevcut seriyi değiştirmez. Satın alma kategoriye özeldir; istediğin top/pota/sahayı karıştırabilirsin.
+
+Alevli top/pota, yıldızlı galaksi/kara delik file/ay, profesyonel NBA temalı salon seti ve buz, yıldırım, orman, sakura, çöl, okyanus, siber şehir, magma, toksik, kraliyet, steampunk, şeker, samuray, Mısır, fırtına, korsan, grafiti setleri eklendi.
+
+Kılavuz ilk 20 atışta uzun, sonra her 20 skorda kalan uzunluğu %15 azalır. Alt sınır 5 nokta; yeni seride sıfırlanır.
+Deliksiz basket +1 altın. Kaçırınca seri biter. Efekt sesi ve müzik ayrı kapanır; arka planda müzik durur.

@@ -1,0 +1,1 @@
+package android.view; public final class WindowInsetsController { public static final int BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE=2; public int hides,mask,behavior; public void hide(int m){hides++;mask=m;} public void setSystemBarsBehavior(int b){behavior=b;} }

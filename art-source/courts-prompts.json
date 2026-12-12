@@ -1,0 +1,85 @@
+{
+  "method": "Built-in image generation; separate call per background",
+  "prompts": [
+    {
+      "id": 3,
+      "prompt": "Use case: stylized-concept. Asset: single portrait background for polished Android basketball game dunk2d, 1024x2048 portrait composition. Beautiful detailed semi-realistic 3D game environment. Eye-level camera slightly elevated, flat clear foreground court filling lower 45%, open middle area for gameplay and uncluttered upper sky for score UI. Court lines receding naturally. NO basketball hoops, NO poles, NO balls, NO people, NO UI, NO watermark, no readable lettering. Rich material detail and atmospheric lighting. Theme: Inferno Court: rooftop street basketball court overlooking volcanic industrial city at sunset, glowing ember cracks in dark asphalt, lava glow far in background, dramatic burnt-orange sky, dark graphite foreground readable and flat. Warm fire ambience, stylish premium arcade environment."
+    },
+    {
+      "id": 4,
+      "prompt": "Use case: stylized-concept. Asset: single portrait background for polished Android basketball game dunk2d, 1024x2048 portrait composition. Beautiful detailed semi-realistic 3D game environment. Eye-level camera slightly elevated, flat clear foreground court filling lower 45%, open middle area for gameplay and uncluttered upper sky for score UI. Court lines receding naturally. NO basketball hoops, NO poles, NO balls, NO people, NO UI, NO watermark, no readable lettering. Rich material detail and atmospheric lighting. Theme: Lunar Galaxy: basketball court marked in luminous violet on actual dusty grey moon ground, small craters outside court, huge Earth low on horizon, intricate spiral purple nebula and starfield in black sky, violet and cyan light, wondrous detailed sci-fi moon base backdrop. No giant obstructing foreground objects."
+    },
+    {
+      "id": 5,
+      "prompt": "Use case: stylized-concept. Asset: single portrait background for polished Android basketball game dunk2d, 1024x2048 portrait composition. Beautiful detailed semi-realistic 3D game environment. Eye-level camera slightly elevated, flat clear foreground court filling lower 45%, open middle area for gameplay and uncluttered upper sky for score UI. Court lines receding naturally. NO basketball hoops, NO poles, NO balls, NO people, NO UI, NO watermark, no readable lettering. Rich material detail and atmospheric lighting. Theme: NBA professional basketball arena: immaculate polished maple hardwood foreground, precise professional court markings, distant red and blue stadium seating and dramatic arena floodlights, dark upper rafters, blue-orange scoreboard glow without lettering, glamorous televised championship atmosphere. Entire empty court, no equipment or hoop."
+    },
+    {
+      "id": 6,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Arctic ice basketball court on frozen blue lake, aurora green and violet overhead, snowy mountains and distant warm research cabins, subtle cracked ice texture with frosted white court lines. Rich cinematic blue."
+    },
+    {
+      "id": 7,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Thunder electric basketball court high on modern city rooftop in midnight storm, distant violet lightning, cyan electric court strips on dark wet concrete, rain clouds, powerful blue atmosphere."
+    },
+    {
+      "id": 8,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Overgrown jungle basketball court in ancient rainforest clearing, detailed tropical ferns and huge trees around edges, sunbeams and mist, green mossy worn concrete court, small distant stone ruins."
+    },
+    {
+      "id": 9,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Sakura courtyard basketball court in Kyoto at spring dawn, pink cherry blossom trees around edges, distant traditional pagodas and mountain, clean muted plum court, soft elegant rosy sky, falling petals."
+    },
+    {
+      "id": 10,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Desert oasis basketball court with terracotta and sand-colored surface, massive wind-carved sandstone canyons, golden late afternoon sun, thin palm silhouettes far to the sides, turquoise oasis in distance."
+    },
+    {
+      "id": 11,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Ocean basketball court on a broad wooden ocean pier, deep turquoise waves visible on sides, coral-colored court lines on weathered navy deck, distant island and sailboat, warm sunset, idyllic coastal atmosphere."
+    },
+    {
+      "id": 12,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Cyberpunk basketball court in futuristic Tokyo alley at midnight, pink cyan neon building facades and pipes, wet dark court reflecting neon, distant holographic abstract patterns with NO letters, dramatic luxurious sci-fi depth."
+    },
+    {
+      "id": 13,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Obsidian basketball court near giant active volcano, intensely glowing lava river beyond a safe raised court, black basalt mountains, orange red magma cracks at court borders, dramatic ember sky, flat unobstructed playing floor."
+    },
+    {
+      "id": 14,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Biohazard basketball court in abandoned sci-fi laboratory courtyard, acid green luminescent vats on the distant perimeter, dark purple industrial pipes, toxic green court markings on black textured concrete, atmospheric fog."
+    },
+    {
+      "id": 15,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Royal gold basketball court in a lavish palace terrace, navy blue playing floor with tasteful gold lines, ornate distant columns and warm lit windows, deep blue evening sky and fine golden detailing."
+    },
+    {
+      "id": 16,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Steampunk basketball court inside spacious Victorian industrial airship hangar, brass pipes and huge distant gears, copper sepia lighting, iron and wood floor with cream court lines, detailed vintage machinery at edges."
+    },
+    {
+      "id": 17,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Candy basketball court in a whimsical pastel confectionery world, pink biscuit playing floor with bright mint court lines, distant giant lollipops and frosting architecture, soft lavender sky, polished cute 3D game art with tactile materials."
+    },
+    {
+      "id": 18,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Samurai basketball court in tranquil Japanese mountain shrine, charcoal stone playing surface with vermilion lines, red torii gates and bamboo at distant edges, full crimson moon and dramatic fog, elegant cinematic red-black palette."
+    },
+    {
+      "id": 19,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Ancient Egyptian basketball court in a spacious temple courtyard, sandstone tiled playing ground with gold and turquoise markings, distant pyramids and sandstone columns, deep blue dusk sky, amber torches around distant perimeter."
+    },
+    {
+      "id": 20,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Storm basketball court on an exposed seaside clifftop, wet slate playing floor, wild faraway sea, dramatic swirling silver storm clouds and cool light breaking through, blue-white court lines, epic cinematic environment."
+    },
+    {
+      "id": 21,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Pirate basketball court on broad deck of a fantastical old wooden pirate ship, distant rigging and masts framing sides without blocking court, turquoise tropical sea, warm sunrise, chalk cream markings on textured dark timber."
+    },
+    {
+      "id": 22,
+      "prompt": "Use case: stylized-concept. Single portrait game background for Android basketball game dunk2d. 1024x2048 aspect. High detail semi-realistic 3D game environment with cinematic atmosphere. Eye-level slightly elevated camera, clear flat foreground court on lower 45%, open middle for game sprites, uncluttered upper area for score UI. Court lines natural perspective. Absolutely NO hoops, poles, balls, people, UI, readable writing or watermarks. Theme: Graffiti street basketball court under a wide urban railway bridge, huge colorful original abstract murals on distant brick walls, orange and turquoise playing floor, warm city sunset beyond bridge, youthful vibrant premium street style, no lettering."
+    }
+  ]
+}

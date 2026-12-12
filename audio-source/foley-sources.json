@@ -1,0 +1,30 @@
+[
+  {
+    "name": "swish-outdoor",
+    "source": "https://freesound.org/people/fattirewhitey/sounds/381410/",
+    "preview": "https://cdn.freesound.org/previews/381/381410_4838185-hq.mp3",
+    "license": "CC0 1.0",
+    "bytes": 309055
+  },
+  {
+    "name": "rim",
+    "source": "https://freesound.org/people/reedhos/sounds/244348/",
+    "preview": "https://cdn.freesound.org/previews/244/244348_4468535-hq.mp3",
+    "license": "CC0 1.0",
+    "bytes": 172089
+  },
+  {
+    "name": "bounce",
+    "source": "https://freesound.org/people/zmobie/sounds/319765/",
+    "preview": "https://cdn.freesound.org/previews/319/319765_3262745-hq.mp3",
+    "license": "CC0 1.0",
+    "bytes": 12107
+  },
+  {
+    "name": "board",
+    "source": "https://freesound.org/people/PerMagnusLindborg/sounds/324247/",
+    "preview": "https://cdn.freesound.org/previews/324/324247_4157407-hq.mp3",
+    "license": "CC0 1.0",
+    "bytes": 17664
+  }
+]

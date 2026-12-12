@@ -1,0 +1,38 @@
+[
+  {
+    "file": "swish.wav",
+    "seconds": 0.63,
+    "peak": 0.72,
+    "bytes": 40364
+  },
+  {
+    "file": "rim.wav",
+    "seconds": 0.51,
+    "peak": 0.78,
+    "bytes": 32684
+  },
+  {
+    "file": "miss.wav",
+    "seconds": 0.410375,
+    "peak": 0.78,
+    "bytes": 26308
+  },
+  {
+    "file": "board.wav",
+    "seconds": 0.48,
+    "peak": 0.78,
+    "bytes": 30764
+  },
+  {
+    "file": "throw.wav",
+    "seconds": 0.09,
+    "peak": 0.42,
+    "bytes": 5804
+  },
+  {
+    "file": "coin.wav",
+    "seconds": 0.075,
+    "peak": 0.32,
+    "bytes": 4844
+  }
+]

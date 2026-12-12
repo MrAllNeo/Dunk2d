@@ -1,0 +1,1 @@
+package android.content.res; import java.io.*;public class AssetFileDescriptor implements AutoCloseable{public static int open;public AssetFileDescriptor(){open++;}public FileDescriptor getFileDescriptor(){return new FileDescriptor();}public long getStartOffset(){return 0;}public long getLength(){return 100;}public void close()throws IOException{open--;}}

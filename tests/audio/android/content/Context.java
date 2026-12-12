@@ -1,0 +1,2 @@
+package android.content; import android.content.res.AssetManager; import android.media.AudioManager;
+public class Context {public static final String AUDIO_SERVICE="audio";public final AssetManager assets=new AssetManager();public final AudioManager manager=new AudioManager();public Context getApplicationContext(){return this;}public AssetManager getAssets(){return assets;}public Object getSystemService(String name){return manager;}}

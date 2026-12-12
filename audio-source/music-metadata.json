@@ -1,0 +1,12 @@
+{
+  "bpm": 86,
+  "bars": 8,
+  "beats": 32,
+  "sample_rate": 44100,
+  "samples": 984558,
+  "duration": 22.325578231292518,
+  "peak": 0.7999999999989404,
+  "rms": 0.16676991198374463,
+  "seam_delta": 0.004120647265577891,
+  "method": "Original synthesis; no music samples"
+}
