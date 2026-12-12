@@ -1,0 +1,14 @@
+/build/
+/signing/
+/validation/
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+*.pem
+*.key
+*.blend1
+/art-source/*-original.png
+/art-source/street_loop.wav
+/audio-source/street_loop.wav
+/art-source/generated-courts.json
